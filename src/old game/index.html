@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>🐢 Crossy Turtle - Modern Adventure</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐢</text></svg>"
+    />
+  </head>
+  <body>
+    <div id="ui">
+      <canvas id="game"></canvas>
+      <div id="topbar">
+        <div id="score">🏆 Score: 0</div>
+        <div id="lives">❤️ Lives: 3</div>
+      </div>
+      <div id="controls" aria-label="Game Controls">
+        <button id="btn-up" title="Move Up">⬆️</button>
+        <button id="btn-left" title="Move Left">⬅️</button>
+        <button id="btn-right" title="Move Right">➡️</button>
+        <button id="btn-down" title="Move Down">⬇️</button>
+      </div>
+      <div id="overlay" class="fullscreen-overlay hidden">
+        <div id="overlay-inner" class="overlay-inner">
+          <h1 id="overlay-title">🎮 Game Over</h1>
+          <p id="overlay-text">Score: 0</p>
+          <button id="btn-restart">🚀 Restart Game</button>
+        </div>
+      </div>
+      <div id="main-menu" class="fullscreen-overlay">
+        <div class="overlay-inner menu">
+          <h1>🐢 Crossy Turtle</h1>
+          <p>Selamat datang di petualangan turtle versi horizontal!</p>
+          <ul>
+            <li>Gunakan tombol panah / WASD atau kontrol sentuh di layar.</li>
+            <li>Hindari kendaraan yang datang dari atas dan bawah.</li>
+            <li>Kumpulkan poin sebanyak mungkin untuk membuka speed boost.</li>
+          </ul>
+          <button id="btn-start">🚀 Mulai Petualangan</button>
+        </div>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
